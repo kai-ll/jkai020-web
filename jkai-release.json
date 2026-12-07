@@ -1,0 +1,24 @@
+{
+  "protocol": 1,
+  "source": "e2daa487bd3db4f4b69586d2668be939eb73a44e",
+  "version": "0.28.300",
+  "base": "/jkai020-web/",
+  "files": [
+    {
+      "name": "assets/index-5Y3KdYht.css",
+      "sha256": "dd1e37ddfcec487fcc1a40dddebd41efc1c7ba5be5edf2942e4c0fa2eaebaf9b"
+    },
+    {
+      "name": "assets/index-LisjY-e_.js",
+      "sha256": "cc3414cc7096db65a10f4fb1615ba7b3b9a8e542b153875c9c3057a4802454af"
+    },
+    {
+      "name": "assets/src-0dwFd49h.js",
+      "sha256": "14530054a2f7e03f1e73f390511291eee4fc15c92fbfc85d8c759b19d2fb8e33"
+    },
+    {
+      "name": "index.html",
+      "sha256": "5c386fede0a100f3f7af7c0bba7c9cd74d6dd20c1f16d07ebc3f366b28ac160b"
+    }
+  ]
+}
