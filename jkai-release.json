@@ -1,7 +1,7 @@
 {
   "protocol": 1,
-  "source": "fb54d4aea560da0bf8188774012831a00ee67a6e",
-  "version": "0.28.357",
+  "source": "ffc0dd1276d13b377c8e84e331246f39554986bf",
+  "version": "0.28.358",
   "base": "/jkai020-web/",
   "files": [
     {
@@ -9,8 +9,8 @@
       "sha256": "dd1e37ddfcec487fcc1a40dddebd41efc1c7ba5be5edf2942e4c0fa2eaebaf9b"
     },
     {
-      "name": "assets/index-w2sJjVCC.js",
-      "sha256": "6774c382b67cf74ef7abefae2bc5ca1494e764dfb645a52cc463fe49ee50bcd8"
+      "name": "assets/index-BM6fEV4f.js",
+      "sha256": "cc25f4f917fe4f00be2725837581fb06275dc9da21bcd9fdaf24d27f5635db39"
     },
     {
       "name": "assets/src-0dwFd49h.js",
@@ -18,7 +18,7 @@
     },
     {
       "name": "index.html",
-      "sha256": "24658de352df591c8f66c805a2c37ae328b978fe7eed314384e1fca6c1005977"
+      "sha256": "4ce0e060d99299215f3de14c7b33d4280264bbd0a417429aaa081133ef93c30d"
     }
   ]
 }
